@@ -19,9 +19,8 @@ const styles = StyleSheet.create({
         borderWidth: 2,
         backgroundColor: '#ffffffb0',
         padding: 20,
-        alignItems: 'center',
         justifyContent: 'flex-start',
-        paddingTop: 70
+        paddingTop: 70,
     },
     input: {
         width: 260,
@@ -70,7 +69,6 @@ const styles = StyleSheet.create({
         justifyContent : 'center',
         alignItems : 'center',
         backgroundColor : '#20979348'
-        
 
     },
     card: {

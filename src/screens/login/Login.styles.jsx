@@ -28,7 +28,7 @@ const styles = StyleSheet.create({
     },
 
     form: {
-        width: 300,
+        
         borderRadius: 15,
         borderColor: '#0d8072',
         borderWidth: 2,
