@@ -3,7 +3,6 @@ const styles = StyleSheet.create({
     main: {
         padding: 20,
         margin: 15,
-        width: 335,
         height: 160,
         borderRadius: 20,
 
@@ -37,7 +36,7 @@ const styles = StyleSheet.create({
     product: {
         padding: 10,
         margin: 17,
-        width: 330,
+
         height: 260,
         borderRadius: 20,
         backgroundColor: '#ffffff',

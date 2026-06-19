@@ -3,7 +3,7 @@ import { StyleSheet } from 'react-native';
 const styles = StyleSheet.create({
 
     top: {
-        width: 360,
+
         height: 50,
         flexDirection: 'row',
         alignItems: 'center',
@@ -39,7 +39,7 @@ const styles = StyleSheet.create({
     main: {
         padding: 20,
         margin: 15,
-        width: 335,
+        width : 'auto',
         height: 190,
         borderRadius: 20,
 
