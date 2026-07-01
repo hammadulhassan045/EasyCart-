@@ -121,3 +121,7 @@ export default function Register() {
         </View>
     )
 }
+
+// assignment of lecture 12 : 
+
+// make a universal button to be used in multiple screens and on press should show different colored confetti
